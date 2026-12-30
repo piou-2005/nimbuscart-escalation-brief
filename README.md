@@ -2,7 +2,7 @@
 
 **Prototype:** a static, clickable review workspace for customer support Team Leads handling refund and escalation tickets.
 
-**Live link:** Not published yet. Publishing is waiting for the user's approval.
+**Live link:** [NimbusCart Escalation Brief](https://piou-2005.github.io/nimbuscart-escalation-brief/) (GitHub Pages deployment queued).
 
 ## Try it in about 2 minutes
 
