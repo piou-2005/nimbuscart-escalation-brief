@@ -1,0 +1,49 @@
+# 05: Metrics and Experiment
+
+Targets are starting assumptions, not results. In week 1, leads handle cases manually so we can record baseline review time and error rate.
+
+## Metrics
+
+| Type | Metric | Baseline | Target and window |
+|---|---|---|---|
+| North Star | Escalations per active lead per week decided from the brief and not reversed within 7 days | 0 (new product) | 15 by week 4; adjust to real ticket volume |
+| Activation | New leads who record a first decision within 24 hours | None yet | 60% in first 4 weeks |
+| Retention | Activated leads with 5 or more decisions in week 3 | Scenario: 68% stop by week 3 (about 32% remain) | At least 50% for the first cohort |
+| Guardrail: silent error rate | Accepted suggestions later found wrong, from a weekly audit | Manual error rate, week 1 | Under 1% and no worse than manual |
+| Guardrail: override rate | Suggestions changed or rejected | Measured in Shadow Mode | Investigate above 20% in any week |
+| Supporting | Median review time per case | Manual time, week 1 | 30% lower by week 4 |
+
+A low override rate is not proof of quality: leads may be accepting without checking. That is why we also audit.
+
+## Staged rollout
+
+### Stage 1: Shadow Mode (2 weeks, after the build)
+The lead decides without seeing the suggestion. We compare the two.
+
+**Hypothesis:** on cases marked Ready for review, at least 85% of suggestions match the lead's decision.
+
+**Sample size:** to tell 85% apart from an unacceptable 75% (one-sided, 5% significance, 80% power), we need about **103 cases**.
+
+**Ship-or-kill rule:** move to Assisted Review only if, within 2 weeks:
+- at least 85 of the first 103 Ready cases match, **and**
+- no mandatory escalation is missed.
+
+If either fails, do not ship; fix and repeat. If we cannot collect 103 cases, extend the window and do not lower the bar.
+
+### Stage 2: Assisted Review (4 weeks)
+Leads see the brief and decide.
+
+**Hypothesis:** review time falls by 30% without more errors than manual handling.
+
+**Sample:** at least 300 audited decisions.
+
+**Move on only if:** the time target is met, no mandatory escalation is missed, and audited errors are under 1%.
+
+### Stage 3: Selective Auto-Approve (future, outside the 4-week sprint)
+Only for unopened items, within both refund windows, at or below ₹1,000, with verified order and payment data. No conflicts, legal threats or duplicate charges.
+
+**Hypothesis:** the error rate for this narrow group is below 1%.
+
+**Sample:** 300 consecutive eligible cases with zero errors. With zero errors in 300, the 95% upper limit is about 1%.
+
+**Stop rule:** any wrong refund pauses auto-approval. It needs the business's explicit opt-in.
