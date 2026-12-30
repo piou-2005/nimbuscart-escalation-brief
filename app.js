@@ -25,7 +25,8 @@
     const c = activeCase();
     state.log.unshift({ time: new Date().toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }), caseId: c.id, title: c.title, suggestion: c.type === 'ready' ? 'Escalate to Team Lead for approval' : c.type === 'conflict' ? 'No suggestion (policy conflict)' : 'No suggestion', decision, reason, override: ['Change', 'Reject', 'Override with 7-day rule', 'Override with 30-day rule'].includes(decision) });
     persist();
-    if (decision === 'Ask for information') { notify('Your decision is saved. Why did you change the suggestion?'); }
+    if (decision === 'Change' || decision === 'Reject') { notify('Your decision is saved. Why did you change the suggestion?'); }
+    else if (decision === 'Ask for information') { notify('Information request recorded.'); }
     else notify(`${decision} recorded in the decision log.`);
     screen = 'audit'; render();
   }
