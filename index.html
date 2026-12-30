@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <title>NimbusCart | Escalation brief</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="NimbusCart home"><span class="brand-mark">n</span><span>Nimbus<span class="brand-light">Cart</span></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <div class="workspace-switch"><span class="workspace-icon">N</span><span><b>NimbusCart Support</b><small>Team Lead workspace</small></span><span class="chevron">⌄</span></div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-screen="onboarding"><span>◫</span> Get started</button>
+        <button class="nav-item" data-screen="queue"><span>▤</span> Review queue <i id="queue-count">4</i></button>
+        <button class="nav-item" data-screen="audit"><span>◷</span> Decision log</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="mini-avatar">AL</div><div><b>Alex Lee</b><small>Team Lead</small></div><button id="reset-demo" class="icon-button" title="Reset demo" aria-label="Reset demo">↺</button></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">n</span> NimbusCart</div><div class="breadcrumbs"><span>Support workspace</span><b>/</b><strong id="crumb-current">Get started</strong></div><div class="top-actions"><span class="demo-chip"><span></span> Demo data</span><button id="top-reset" class="quiet-button">Reset demo</button><div class="mini-avatar">AL</div></div></header>
+      <div id="app" class="page-wrap" aria-live="polite"></div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="confirm-dialog" class="confirm-dialog"><div class="dialog-icon">!</div><h2>Confirm this approval</h2><p id="confirm-copy">This records approval only. It does not send money.</p><div class="dialog-actions"><button class="button secondary" id="cancel-confirm">Go back</button><button class="button primary" id="finish-confirm">Confirm approval</button></div></dialog>
+</body>
+</html>
