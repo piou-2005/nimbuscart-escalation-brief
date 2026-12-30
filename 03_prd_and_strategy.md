@@ -1,5 +1,9 @@
 # 03: Product Strategy and PRD
 
+## In one minute
+
+When a refund or escalation reaches a Team Lead, the prototype puts the request, evidence, policy, and next decision together. It says what is missing or conflicting, and the human lead makes and records the decision. This should make checking easier without asking people to trust a confident answer blindly.
+
 ## Product in one line
 
 An **escalation brief**: a refund or escalation reaches the Team Lead as one screen with the facts, the policy and the decision needed. The lead decides.

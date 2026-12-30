@@ -1,5 +1,9 @@
 # 01: User Research
 
+## In one minute
+
+I asked five people how they use AI for support. Only one matched the Team Lead persona exactly, so these answers are early clues, not proof. People said they check AI answers, and several described wrong or old refund rules. That led me to design a brief with evidence and keep the final decision with a person.
+
 **Persona:** Customer Support Team Leads who handle refund and escalation tickets
 
 ## What I wanted to understand

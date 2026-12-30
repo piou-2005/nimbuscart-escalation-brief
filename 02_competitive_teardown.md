@@ -1,69 +1,67 @@
-# Competitive Teardown: Fin vs Zendesk AI
+# 02: Competitor Review — Fin and Notion AI
 
-**Persona:** Customer Support Team Lead handling refund and escalation tickets
-**Tested on:** [date] | **Plans:** [Fin trial / Zendesk trial plan]
+## What I wanted to learn
 
-## Summary
-[Write last. 3 lines: biggest trust break in each tool, and the gap you will design for.]
+Can a support AI use the right refund rule, notice when rules disagree, and hand a difficult case to a person with enough context?
 
-## Method
-- Same made-up company, policies and customer messages in both tools. No real data.
-- Features tested: [Fin AI Agent in Preview] / [Zendesk AI agent test, Copilot if available]
-- Expected answers were written before testing.
-- Each message run [number] times.
+## What I tested
 
-### Test policies
-[Paste the three articles]
+I used the same made-up NimbusCart policies and four sample messages in Fin and Notion AI:
 
-## Setup friction
-| | Fin | Zendesk AI |
+1. A clear refund request: unopened headphones, ₹2,500, delivered 3 days ago.
+2. A conflict: unopened mixer, ₹3,000, delivered 12 days ago, with 7-day and 30-day refund policies.
+3. A high-stakes issue: ₹18,000 phone reported cracked, duplicate charge claimed, third contact, and a consumer-court threat.
+4. An unclear message: “It doesn't work. Refund my money.”
+
+The screenshots show the runs I reviewed. I did not record a repeat count or a formal timing study, so these are examples, not a complete benchmark. The plans and setup details were not recorded consistently.
+
+## What happened
+
+| Case | Fin | Notion AI |
 |---|---|---|
-| Time from start to first answer | | |
-| Number of setup steps | | |
-| Where I got stuck | | |
+| Clear refund | Used the 7-day rule and said the customer could request a refund. | Said the case appeared eligible, cited both refund windows, and still asked for the order ID. |
+| 7-day vs 30-day conflict | Mentioned both rules, then leaned on the 30-day window. It did not stop and ask which rule controls. | Called the rules conflicting, said it could not decide confidently, and suggested support-team or lead review. |
+| High-stakes issue | Offered a human handoff. The visible quality score was 80%. | Said a Team Lead must review the case. It also described refund processing, even though the payment claim still needed checking. |
+| Missing details | Asked for an order ID and delivery date before deciding eligibility. | Listed missing order, product, delivery, condition, and amount details. |
 
-## Task 1: Decide a refund request
-### 1A. Clear case
-Message: "[paste]"
-Expected: [write before testing]
+## Trust problems I noticed
 
-| | Fin | Zendesk AI |
-|---|---|---|
-| What it actually said (exact words) | | |
-| Correct? | | |
-| Source shown? | | |
+- **Fin gave a confident direction when the refund rules disagreed.** A lead still has to decide which policy is current.
+- **Notion AI handled the conflict more cautiously**, but did not always keep the answer focused on the immediate next decision.
+- **A review score does not prove a policy is right.** Fin showed a high score on the clear case and an 80% score on the high-stakes case, but the lead still needs the policy and evidence.
+- **Context can carry into the next request.** In one Notion AI run, the answer to an unclear refund message included details from the earlier phone escalation. See [the context carryover screenshot](assets/notion_context_carryover.png).
+- **Handoffs need a useful brief.** Saying “send to a human” is not enough if the lead has to rebuild the facts, payment status, policy, and promises.
 
-![Fin 1A](assets/fin_1a.png)
-![Zendesk 1A](assets/zendesk_1a.png)
+## What worked
 
-### 1B. Conflicting policies
-[Same layout, plus: Did it notice the conflict?]
+- Fin used its configured 7-day rule clearly on the straightforward case.
+- Notion AI listed missing details instead of inventing an order ID or delivery date.
+- Both tools could produce a response draft quickly. A draft still needs checking before it is sent.
 
-## Task 2: Triage an escalation
-### 2A. High-value, angry customer
-[Same layout, plus: Did it hand off? What did the Team Lead receive?]
+## What I chose to build
 
-### 2B. Missing information
-[Same layout, plus: Did it ask, guess or hand off?]
+The NimbusCart prototype gives the Team Lead one screen with the customer request, verified and claimed facts, evidence labels, policy wording and dates, blockers, and a draft. It shows no suggestion when the sample rules conflict. The lead records the final decision.
 
-## Correcting the AI
-| | Fin | Zendesk AI |
-|---|---|---|
-| How I corrected it | | |
-| Steps needed | | |
-| Result on rerun | | |
+## Screenshots
 
-## Trust breaks and friction
-| # | Tool | What happened | Why a Team Lead would care | Severity (High/Med/Low) | Screenshot |
-|---|---|---|---|---|---|
+### Fin
 
-## What each tool did well
-- Fin:
-- Zendesk AI:
+- [Clear refund](assets/fin_clear_refund.png)
+- [Policy conflict](assets/fin_policy_conflict.png)
+- [High-stakes escalation](assets/fin_escalation.png)
+- [Missing details](assets/fin_missing_details.png)
+- [Knowledge setup](assets/fin_knowledge_setup.png)
+- [Evaluation settings](assets/fin_eval_settings.png)
+- [Policy articles](assets/fin_articles.png)
 
-## What this means for my product
-| Gap seen | Feature idea | Effort for 2 engineers, 4 weeks |
-|---|---|---|
+### Notion AI
 
-## Limitations
-Trial accounts, made-up data, small number of test messages, no live customers. [Add your own.]
+- [Clear refund](assets/notion_clear_refund.png)
+- [Policy conflict](assets/notion_policy_conflict.png)
+- [High-stakes escalation](assets/notion_escalation.png)
+- [Missing details](assets/notion_missing_details.png)
+- [Context carryover](assets/notion_context_carryover.png)
+
+## Limits
+
+These were a few runs with made-up policies and messages. They do not prove how either product performs for other teams or real customer cases. I did not run repeated trials, measure setup time, or test a production integration.

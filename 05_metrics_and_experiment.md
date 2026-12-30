@@ -1,5 +1,9 @@
 # 05: Metrics and Experiment
 
+## In one minute
+
+First measure how long leads take and how often decisions are wrong without the product. Then compare the brief with those results. Do not move to broader automation unless the safety checks pass. The numbers below are targets to test, not results already achieved.
+
 Targets are starting assumptions, not results. In week 1, leads handle cases manually so we can record baseline review time and error rate.
 
 ## Metrics
