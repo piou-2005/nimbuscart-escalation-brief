@@ -24,7 +24,7 @@ There are no backend services, login, API keys, payment connections or live AI c
 
 ## Survey and response screening
 
-- [Open the 3-minute customer-support survey](https://docs.google.com/forms/d/e/1FAIpQLSeAPye4rpZMILlfr15lBlSP8y6LParLPnSbsJ1gq6gR7gA__A/viewform)
+- [Open the 3-minute customer-support survey](https://docs.google.com/forms/d/e/1FAIpQLScEeTAlNMmvsia_Q27elFMIFBGTVNl8wZ_5C0CLe1wBkLc6Xw/viewform?usp=sharing&ouid=112719319217795355959)
 - [SurveySwap results screenshot](assets/surveyswap_results.png)
 - [LinkedIn outreach screenshot](assets/survey_proof.png), with recipients hidden. It shows that I asked people, not who replied.
 
