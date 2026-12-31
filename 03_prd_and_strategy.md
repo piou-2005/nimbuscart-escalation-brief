@@ -1,8 +1,10 @@
 # 03: Product Strategy and PRD
 
+A **PRD** (product requirements document) explains what to build and why.
+
 ## In one minute
 
-When a refund or escalation reaches a Team Lead, the prototype puts the request, evidence, policy, and next decision together. It says what is missing or conflicting, and the human lead makes and records the decision. This should make checking easier without asking people to trust a confident answer blindly.
+When a refund or escalation reaches a Team Lead, the prototype puts the request, evidence, policy, and next decision together. It says what is missing or conflicting, and the human lead makes and records the decision. My goal is to make checking easier without asking people to trust a confident answer blindly.
 
 ## Product in one line
 
@@ -10,7 +12,7 @@ An **escalation brief**: a refund or escalation reaches the Team Lead as one scr
 
 ## How this addresses the Week-3 trust drop
 
-The assignment scenario says 68% of beta customers stop using the copilot by Week 3, for three reasons. The brief is how we rebuild trust, not only a way to save time.
+The assignment scenario says 68% of beta customers stop using the copilot by Week 3, for three reasons. My idea is that the brief can rebuild trust, not only save time.
 
 | Cause | Our response | Priority |
 |---|---|---|
@@ -22,7 +24,7 @@ The assignment scenario says 68% of beta customers stop using the copilot by Wee
 
 **Target segment:** Customer Support Team Leads who handle refund and escalation tickets in mid-sized teams.
 
-**Job to be done:** When a case is escalated to me, help me understand it and decide without reading and checking everything from scratch.
+**Job to be done** (what the user is trying to achieve): When a case is escalated to me, help me understand it and decide without reading and checking everything from scratch.
 
 ## Why this problem
 
@@ -33,13 +35,15 @@ The assignment scenario says 68% of beta customers stop using the copilot by Wee
 | Fin pointed to the 30-day window without resolving a 7-day rule | Part B |
 | Notion AI carried one case into the next message in one test | Part B |
 
-**Hypothesis:** the biggest cost for a lead is rebuilding the case: thread, order, payment, policy and promises already made. A brief that shows these with sources should cut review time without asking the lead to trust the AI blindly.
+**Hypothesis** (an idea I still need to test): the biggest cost for a lead is rebuilding the case: thread, order, payment, policy and promises already made. A brief that shows these with sources should cut review time without asking the lead to trust the AI blindly.
 
 This is not yet proven. Only 1 of 5 respondents matched the persona, and none was observed handling an escalation.
 
-**Directions not chosen:** better model accuracy can't settle two contradictory policies, and auto-approving routine refunds (which one respondent wanted) risks mistakes that can't be undone.
+**Directions not chosen:** a more accurate AI model still cannot settle two policies that disagree. Also, auto-approving routine refunds (which one respondent wanted) risks mistakes that can't be undone.
 
 ## Sprint scope: 1 AI Engineer, 1 Full-Stack Engineer, 4 weeks
+
+This is the plan for a first real version. The current NimbusCart demo is simpler: its AI output is mocked (written in advance), its data is made up, and it saves only in the browser. It has no live AI or payment connection.
 
 ### 1. Escalation brief
 - **Shows:** what the customer wants, verified facts versus claims, promises already made, the exact policy line with its date, and the decision needed. Each fact links to its source.
@@ -67,6 +71,8 @@ This is not yet proven. Only 1 of 5 respondents matched the persona, and none wa
 
 ## Anti-roadmap
 
+These are things I am choosing **not** to build yet.
+
 | Not building | Why it's tempting | Why not now | Instead |
 |---|---|---|---|
 | Auto-approval of refunds | Biggest time saving | Irreversible errors; little evidence | Fast review of clear cases |
@@ -75,6 +81,8 @@ This is not yet proven. Only 1 of 5 respondents matched the persona, and none wa
 | Automatic learning from overrides | Gets better on its own | A wrong override could spread | Policy owner reviews the log |
 
 ## AI failure matrix
+
+This table shows what should happen when things go wrong. **Microcopy** is the short text on screen. A **fallback** is what happens next. A **feedback signal** is what we record to learn from it.
 
 The rule behind every row: if the product isn't sure, it says why and what to do next.
 

@@ -1,6 +1,6 @@
 # NimbusCart Escalation Brief
 
-**Prototype:** a static, clickable review workspace for customer support Team Leads handling refund and escalation tickets.
+**Prototype:** a clickable demo for customer support Team Leads who handle refunds and escalations (cases passed up to them). It shows the request, evidence, policy, blockers and next decision on one screen. The lead decides. A **static** prototype means it runs in the browser with no server.
 
 **Live link:** [NimbusCart Escalation Brief](https://nimbuscart-escalation-brief.vercel.app/).
 
@@ -18,7 +18,21 @@ Use **Reset demo** to clear saved decisions and return to onboarding.
 
 ## What is mocked
 
+**Mocked** means written in advance to show how the product could behave.
+
 There are no backend services, login, API keys, payment connections or live AI calls. AI output, NimbusCart, the policies, customers, ticket history, orders and payment information are made up for this demo. User-added policy text is stored in this browser and shown in the brief, but the prototype does not interpret it; it blocks suggestions and asks the lead to review it. The app stores demo state in this browser. A recorded approval does not send money.
+
+## Survey and response screening
+
+- [Open the 3-minute customer-support survey](https://docs.google.com/forms/d/e/1FAIpQLSeAPye4rpZMILlfr15lBlSP8y6LParLPnSbsJ1gq6gR7gA__A/viewform)
+- [SurveySwap results screenshot](assets/surveyswap_results.png)
+- [LinkedIn outreach screenshot](assets/survey_proof.png), with recipients hidden. It shows that I asked people, not who replied.
+
+**How I screened SurveySwap responses:** SurveySwap marked all 6 as qualified. I read them and judged that only 2 felt genuine enough to use, so I left out the other 4. This was my own judgment, not a tested way of detecting fake responses. The screenshot shows the platform's count, not my screening.
+
+The [research document](01_user_research.md) analyses 5 responses in total: 3 from Google Forms and these 2.
+
+**Outreach:** I messaged people directly on LinkedIn to ask them to fill in the survey ([screenshot](assets/survey_proof.png)). The screenshot shows my outreach, not who replied. I did not run 15-minute interviews, and these short survey answers give less depth than interviews would.
 
 ## Project documents
 

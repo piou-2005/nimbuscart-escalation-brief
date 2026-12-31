@@ -2,9 +2,9 @@
 
 ## In one minute
 
-I asked five people how they use AI for support. Only one matched the Team Lead persona exactly, so these answers are early clues, not proof. People said they check AI answers, and several described wrong or old refund rules. That led me to design a brief with evidence and keep the final decision with a person.
+I looked at five survey answers about how people use AI for support. Only one person matched my target user exactly, so these are early clues, not proof. All five said they check AI answers. Three described drafts that got a policy wrong or used an old one. So I chose to design a **brief** (a one-screen case summary) that shows the evidence and leaves the decision to a person.
 
-**Persona:** Customer Support Team Leads who handle refund and escalation tickets
+**Persona (the user I am designing for):** Customer Support Team Leads who handle refund and escalation tickets
 
 ## What I wanted to understand
 
@@ -12,7 +12,7 @@ Where do support teams already use AI, how much do they check its work, and what
 
 ## Who answered
 
-I collected 5 structured survey responses on 30 December 2026: 3 through a Google Form shared with working professionals on LinkedIn, and 2 through SurveySwap. I did not run interviews. This is **short of the 15 responses the assignment asks for**.
+This research uses 5 structured survey responses collected on 30 December 2026: 3 through a Google Form shared with working professionals on LinkedIn, and 2 through SurveySwap. SurveySwap [showed 6 qualified responses](assets/surveyswap_results.png). I judged that only 2 felt genuine enough to use and left out the other 4. This was my own judgment. I did not run interviews. This is **short of the 15 responses the assignment asks for**.
 
 | ID | Source | Role (self-reported) | Experience |
 |---|---|---|---|
@@ -22,7 +22,7 @@ I collected 5 structured survey responses on 30 December 2026: 3 through a Googl
 | S1 | SurveySwap | Customer Support Executive | 1–3 years |
 | S2 | SurveySwap | Other | Less than 1 year |
 
-Only G2 matches my persona exactly. The rest give useful context, but they are not evidence about what refund and escalation leads do.
+Only G2 matches my target user exactly. The others give useful background. They do not show what refund and escalation leads do.
 
 ## What they told me
 
@@ -59,6 +59,8 @@ Parts of this read like a customer's point of view, so I treat it with some caut
 
 > "I’d rely on AI more if it used clear, up-to-date policies and gave a brief explanation for its suggestions. For refunds or escalations, I’d still want to review the customer’s history and make the final decision myself."
 
+The second quote is an excerpt. G3's answer went on to recommend SurveySwap to me for finding respondents and wished me luck. I left that out because it is not about support work.
+
 **S1.** An AI draft offered a full refund after the 30-day window, when the company's policy allowed only store credit. S1 caught it, rewrote the reply and flagged the template to a team lead.
 
 > "Right now, double-checking its work takes almost as long as writing the reply myself."
@@ -73,22 +75,26 @@ S2 asked for "Clearer policy rules, higher accuracy, and human approval before i
 
 ## Patterns and pain points
 
-- **Wrong policy is the concrete failure.** G3, S1 and S2 each described a draft that didn't match current policy. A fluent answer isn't enough if the rule behind it is old.
-- **Checking is part of the job.** Everyone checks every answer. That is extra work, and S1 says it nearly cancels the benefit.
-- **Money and escalations need a person.** Several prefer to handle these without AI, and G3 and S2 want the final say or approval to stay human.
+These are the things I noticed across the answers.
+
+- **Wrong policy was the clearest problem.** G3, S1 and S2 each described a draft with a policy mistake. A well-written answer is not enough if the rule behind it is wrong.
+- **Checking is part of the job.** All five said they check every answer. S1 says checking takes almost as long as writing.
+- **Money and escalations need a person.** An escalation is a case passed to someone more senior. Several prefer to handle these without AI, and G3 and S2 want the final say or approval to stay human.
 - **Some routine work could go further.** G1 wants routine refunds processed, with complex cases handed over with full history.
 
 ## What I learned from the responses
 
-**1. I assumed automation would cut human involvement in refunds, with people needed mainly for high-value or complex cases.** The responses challenge this. All 5 check every AI answer, and G3 wants to make the final refund decision. G1's wish for automated routine refunds shows it isn't the same for everyone.
+**1. I assumed automation would cut human involvement in refunds, with people needed mainly for high-value or complex cases.** The answers made me question this. All 5 check every AI answer, and G3 wants to make the final refund decision. G1's wish for automated routine refunds shows it isn't the same for everyone.
 **Change in direction:** I will design for faster checking and clear approval, not automatic refunds.
 
-**2. I assumed support staff would use AI mainly for writing and summarising, not for decisions involving money.** This was only partly challenged. Writing (4 of 5) and summarising (3 of 5) were common, but 2 of 5 also use AI to suggest refunds or replacements.
+**2. I assumed support staff would use AI mainly for writing and summarising, not for decisions involving money.** The answers only partly questioned this. Writing (4 of 5) and summarising (3 of 5) were common, but 2 of 5 also use AI to suggest refunds or replacements.
 **Change in direction:** refund suggestions need a visible policy source. Suggesting and approving a refund should be separate steps.
 
 ## What this means for the product
 
-I want to test a review screen that shows the recommendation, the exact policy and its date, and the relevant order history together. It should say when it isn't sure and leave approval to a person.
+**What I chose:** a review screen that shows the recommendation, the exact policy and its date, and the relevant order history together. It should say when it isn't sure and leave approval to a person.
+
+**What is still uncertain:** whether this screen actually makes checking faster. I have not tested that.
 
 ## Limitations
 
@@ -97,4 +103,4 @@ I want to test a review screen that shows the recommendation, the exact policy a
 - Some open answers are very short.
 - The survey doesn't show why use drops by Week 3.
 
-**Next:** follow up with refund and escalation leads about what checking involves and which cases they would let AI handle.
+**Next step (not done yet):** follow up with refund and escalation leads about what checking involves and which cases they would let AI handle.
